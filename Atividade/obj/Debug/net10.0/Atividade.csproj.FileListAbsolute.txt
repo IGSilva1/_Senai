@@ -1,0 +1,14 @@
+C:\Users\User\Documents\_SENAI\atividade\bin\Debug\net10.0\Atividade.exe
+C:\Users\User\Documents\_SENAI\atividade\bin\Debug\net10.0\Atividade.deps.json
+C:\Users\User\Documents\_SENAI\atividade\bin\Debug\net10.0\Atividade.runtimeconfig.json
+C:\Users\User\Documents\_SENAI\atividade\bin\Debug\net10.0\Atividade.dll
+C:\Users\User\Documents\_SENAI\atividade\bin\Debug\net10.0\Atividade.pdb
+C:\Users\User\Documents\_SENAI\atividade\obj\Debug\net10.0\Atividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\_SENAI\atividade\obj\Debug\net10.0\Atividade.AssemblyInfoInputs.cache
+C:\Users\User\Documents\_SENAI\atividade\obj\Debug\net10.0\Atividade.AssemblyInfo.cs
+C:\Users\User\Documents\_SENAI\atividade\obj\Debug\net10.0\Atividade.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\_SENAI\atividade\obj\Debug\net10.0\Atividade.dll
+C:\Users\User\Documents\_SENAI\atividade\obj\Debug\net10.0\refint\Atividade.dll
+C:\Users\User\Documents\_SENAI\atividade\obj\Debug\net10.0\Atividade.pdb
+C:\Users\User\Documents\_SENAI\atividade\obj\Debug\net10.0\Atividade.genruntimeconfig.cache
+C:\Users\User\Documents\_SENAI\atividade\obj\Debug\net10.0\ref\Atividade.dll
